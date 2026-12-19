@@ -35,10 +35,7 @@ struct ThreeOneOSFiveApp: App {
     }
 
     private func checkForUpdate() {
-        Task {
-            return
-            await MainActor.run { updateOffer = offer }
-        }
+        return
     }
 
     var body: some Scene {
