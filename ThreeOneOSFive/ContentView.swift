@@ -43,11 +43,6 @@ struct ContentView: View {
 
     var body: some View {
         ZStack {
-            Image("Fondo")
-                .resizable()
-                .scaledToFill()
-                .ignoresSafeArea()
-            Color.black.opacity(0.55).ignoresSafeArea()
             VStack {
                 HStack(spacing: 5) {
                     Text("@belezadg7")
@@ -84,6 +79,13 @@ struct ContentView: View {
                 compactLayout
             }
             }
+        }
+        .background {
+            Image("Fondo")
+                .resizable()
+                .scaledToFill()
+                .overlay(Color.black.opacity(0.55))
+                .ignoresSafeArea()
         }
         .tint(AppTheme.accent)
         .imageScale(.small)
