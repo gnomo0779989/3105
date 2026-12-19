@@ -36,7 +36,7 @@ struct ThreeOneOSFiveApp: App {
 
     private func checkForUpdate() {
         Task {
-            guard let offer = await AppUpdateChecker.check() else { return }
+            return
             await MainActor.run { updateOffer = offer }
         }
     }
