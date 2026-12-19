@@ -42,11 +42,18 @@ struct ContentView: View {
     }
 
     var body: some View {
-        Group {
+        ZStack {
+            Image("Fondo")
+                .resizable()
+                .scaledToFill()
+                .ignoresSafeArea()
+            Color.black.opacity(0.55).ignoresSafeArea()
+            Group {
             if horizontalSizeClass == .regular {
                 regularLayout
             } else {
                 compactLayout
+            }
             }
         }
         .tint(AppTheme.accent)
