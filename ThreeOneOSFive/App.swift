@@ -17,6 +17,16 @@ struct ThreeOneOSFiveApp: App {
 
     init() {
         setupLogCapture()
+
+        let tabBar = UITabBarAppearance()
+        tabBar.configureWithDefaultBackground()
+        tabBar.backgroundEffect = UIBlurEffect(style: .systemUltraThinMaterialDark)
+        tabBar.backgroundColor = UIColor.white.withAlphaComponent(0.08)
+        tabBar.shadowColor = UIColor.white.withAlphaComponent(0.18)
+        UITabBar.appearance().standardAppearance = tabBar
+        UITabBar.appearance().scrollEdgeAppearance = tabBar
+        UITabBar.appearance().tintColor = .white
+        UITabBar.appearance().unselectedItemTintColor = UIColor.white.withAlphaComponent(0.55)
         log("app: 3105 launching — iOS \(AppInfo.osVersion) (\(AppInfo.osBuild)) \(AppInfo.machineName)")
     }
 
