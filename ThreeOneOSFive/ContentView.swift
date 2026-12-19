@@ -48,6 +48,27 @@ struct ContentView: View {
                 .scaledToFill()
                 .ignoresSafeArea()
             Color.black.opacity(0.55).ignoresSafeArea()
+            VStack {
+                Spacer()
+                Link(destination: URL(string: "https://discord.gg/bzJWVp8AXH")!) {
+                    Text("Entrar al Discord")
+                        .font(.headline)
+                        .foregroundStyle(.black)
+                        .padding(.horizontal, 22)
+                        .padding(.vertical, 12)
+                        .background(Color.white.opacity(0.88), in: Capsule())
+                }
+                Link(destination: URL(string: "https://t.me/belezadg7")!) {
+                    Text("Entrar a Telegram")
+                        .font(.headline)
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 22)
+                        .padding(.vertical, 12)
+                        .background(Color.white.opacity(0.16), in: Capsule())
+                }
+                .padding(.top, 10)
+                .padding(.bottom, 84)
+            }
             Group {
             if horizontalSizeClass == .regular {
                 regularLayout
