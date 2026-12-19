@@ -49,6 +49,14 @@ struct ContentView: View {
                 .ignoresSafeArea()
             Color.black.opacity(0.55).ignoresSafeArea()
             VStack {
+                HStack(spacing: 5) {
+                    Text("@belezadg7")
+                        .font(.headline)
+                        .foregroundStyle(.white)
+                    Image(systemName: "checkmark.seal.fill")
+                        .foregroundStyle(Color(red: 0, green: 0.58, blue: 0.96))
+                }
+                .padding(.top, 54)
                 Spacer()
                 Link(destination: URL(string: "https://discord.gg/bzJWVp8AXH")!) {
                     Text("Entrar al Discord")
